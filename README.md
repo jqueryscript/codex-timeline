@@ -2,9 +2,9 @@
 
 A source-backed timeline of OpenAI Codex, from the original 2021 coding model to the modern CLI, cloud agent, apps, models, and integrations.
 
-**Last verified:** November 20, 2026
+**Last verified:** December 12, 2026
 
-**Latest major update:** November 20, 2026
+**Latest major update:** December 11, 2026
 
 **Published article:** [Codex Timeline: Release Dates, Versions, and Major Updates](https://www.scriptbyai.com/codex-timeline/)
 
@@ -18,12 +18,29 @@ This repository records the releases that changed Codex's product identity, capa
 
 ## Latest update
 
-Codex CLI 0.171.0 added GPT-6.2 Astra and GPT-6.2 Sol to its model catalogs, with Sol as the default selection. The terminal workspace became enabled by default and showed searchable document previews, image previews, and subagent transcripts beside the main conversation. The release added undo and redo in the non-Vim composer, remote noninteractive sessions through an existing app server, and device pairing commands in the terminal.
+On December 11, OpenAI began rolling out GPT-6.3 Astra in Codex with audio and video understanding and persistent mode for longer tasks. Codex CLI 0.177.3 made Astra the default in the bundled model catalog and added it to Amazon Bedrock and Google Cloud Vertex AI.
 
 ## Timeline at a glance
 
 | Date | Event | What changed |
 |---|---|---|
+| December 11, 2026 | Codex CLI 0.177.3 | GPT-6.3 Astra became the bundled CLI default and gained CLI availability through Amazon Bedrock and Google Cloud Vertex AI. |
+| December 11, 2026 | GPT-6.3 Astra begins rolling out in Codex | OpenAI began rolling out GPT-6.3 Astra with audio and video understanding and persistent mode for longer tasks. |
+| December 11, 2026 | Codex CLI 0.177.0 | Cloud sessions gained a plugin picker, and switching terminal chats preserved live output and drafts. |
+| December 10, 2026 | Codex CLI 0.176.0 | Approval requests went directly to users by default, and archived chats became searchable and restorable. |
+| December 10, 2026 | Codex Cloud environment search and file sharing on iOS | The iOS app added environment search, file sharing, and Read Aloud for completed replies. |
+| December 10, 2026 | Codex desktop adds recent pull requests and diff settings | Code Review added a recent pull request list and a setting to keep test changes expanded. |
+| December 9, 2026 | Codex CLI 0.175.0 | Scripts gained `codex exec --cloud` for Cloud runs and JSON output. The legacy `codex cloud` and `codex apply` commands were removed. |
+| December 8, 2026 | Codex desktop adds review suggestions and SSH file downloads | Users could copy suggested replacements from pull request comments and download files from SSH projects. |
+| December 4, 2026 | Composer predictions exit beta | Suggested follow-ups reached general availability, with a gradual expansion to Cloud threads for personal ChatGPT Pro users. |
+| December 4, 2026 | Codex CLI 0.174.0 | The CLI added interactive Cloud start and resume commands and brought Cloud and local tasks into one task list. |
+| December 2, 2026 | GPT-5.6 Sol and Terra leave the Codex model picker | Both models left the picker for most users. Existing affected chats are scheduled to switch models starting December 23. |
+| December 2, 2026 | Codex CLI 0.173.0 | MCP connections became shared by default, and administrators gained controls for daemon updates. |
+| December 1, 2026 | Codex Cloud environment editing on iOS | iOS added Cloud environment setup and saved Cloud side chats. |
+| December 1, 2026 | Pull request labels in Codex desktop | Code Review added GitHub pull request labels and let users with repository permission edit them. |
+| November 30, 2026 | Browser and desktop access in Codex Cloud | Cloud tasks gained browser and desktop tools for testing apps, with private HTTP previews and SSH access. |
+| November 24, 2026 | Codex CLI 0.172.0 | Thread links opened saved chats and subagent conversations in the terminal. App-server clients gained Amazon Bedrock Runtime setup. |
+| November 23, 2026 | CSV previews in Codex desktop | Codex desktop added a table view for CSV files and let users edit the source in the same tab. |
 | November 20, 2026 | Codex CLI 0.171.0 | GPT-6.2 Astra and Sol joined the CLI model catalogs, with Sol selected by default. The terminal workspace became available by default. |
 | November 18, 2026 | Saved side chats and project selection on iOS | iOS added saved side chats on compatible paired computers and a project picker for new Codex tasks. |
 | November 18, 2026 | Codex CLI 0.170.0 | The terminal added WebRTC support for real-time voice, and Cloud sessions gained more reliable reconnection. |
@@ -226,6 +243,42 @@ Stable CLI versions 0.159.2, 0.160.1, and 0.162.1 were reviewed but contained fi
 
 **November 20, 2026 — Codex CLI 0.171.0.** Codex CLI 0.171.0 added GPT-6.2 Astra and GPT-6.2 Sol to its model catalogs, with Sol as the default selection. The terminal workspace became enabled by default and showed searchable document previews, image previews, and subagent transcripts beside the main conversation. The release added undo and redo in the non-Vim composer, remote noninteractive sessions through an existing app server, and device pairing commands in the terminal.
 
+**November 23, 2026 — CSV previews in Codex desktop.** Codex app 26.1120 added a table preview for CSV files. Users could switch to the source and edit the file in the same tab. The app also began remembering the last-used source or preview mode for Markdown.
+
+**November 24, 2026 — Codex CLI 0.172.0.** Users could follow thread links from search results or transcripts to open saved conversations and subagent threads, and use Tab to complete slash-command arguments. `codex exec resume` began restoring the saved working directory, workspace roots, and sandbox permissions unless explicitly overridden. App-server clients gained Amazon Bedrock Runtime setup.
+
+**November 30, 2026 — Browser and desktop access in Codex Cloud.** Codex Cloud added browser and desktop tools for testing apps inside the cloud environment. Where the task supports them, users can watch Codex work, open the running app through a private HTTP preview, or connect over SSH. The Default environment can start a task without a repository. Reusable environments can connect to GitHub or GitLab repositories.
+
+### December 2026: GPT-6.3 Astra and Codex Cloud in the CLI
+
+**December 1, 2026 — Pull request labels in Codex desktop.** Codex app 26.1123 showed GitHub pull request labels in Code Review. Users with permission could search the repository's labels and apply or remove them from the app.
+
+**December 1, 2026 — Codex Cloud environment editing on iOS.** ChatGPT for iOS 1.2026.328 let users create and edit Codex Cloud environments where available. Users could pick a saved environment or a starting folder on a registered Cloud computer and reopen saved Cloud side chats from the original task.
+
+**December 2, 2026 — Codex CLI 0.173.0.** Codex began sharing MCP connections by default. Synchronous hooks that support `onFailure: block` could stop a tool call when a pre-tool check failed. Administrators gained a setting to disable scheduled and manual daemon updates.
+
+**December 2, 2026 — GPT-5.6 Sol and Terra leave the Codex model picker.** Codex removed GPT-5.6 Sol and Terra from the model picker for most users. Existing affected chats can keep using their current model until the scheduled transition. Beginning December 23, sending a new message in an affected chat will switch Sol to GPT-6.2 Sol and Terra to GPT-6.1 Terra. GPT-5.6 Luna remains available.
+
+**December 4, 2026 — Codex CLI 0.174.0.** Users could start Cloud chats with `codex --cloud`, resume them with `codex resume --cloud`, and choose a Cloud environment with `--env`. The Agent Command Center listed local and connected Cloud tasks together. Terminal sign-in also gained guided setup for Google Cloud Vertex AI and custom gateways by default.
+
+**December 4, 2026 — Composer predictions exit beta.** Composer predictions left beta. The feature suggests a follow-up that users can accept as an editable draft. On December 4, OpenAI began expanding access from local and SSH threads to Codex Cloud threads for personal ChatGPT Pro users aged 18 or older in regions where predictions are available. For Business and Enterprise, the December 4 release covered local and SSH threads in the desktop app.
+
+**December 8, 2026 — Codex desktop adds review suggestions and SSH file downloads.** Codex app 26.1204 displayed the lines a reviewer proposed replacing or deleting in GitHub pull request comments and let users copy replacement text. Users could download a copy of a file from an SSH project. Administrators gained a control to block local Codex sessions on managed devices.
+
+**December 9, 2026 — Codex CLI 0.175.0.** Cloud tasks became scriptable with `codex exec --cloud`, which can resume existing Cloud threads and stream JSON results. This release removed the legacy `codex cloud` and `codex apply` commands. The `/diff` view also began showing staged, unstaged, and untracked changes across the worktree from any subdirectory.
+
+**December 10, 2026 — Codex desktop adds recent pull requests and diff settings.** Codex app 26.1209 added a Recents list in Code Review so users could reopen pull requests they had viewed. Users could also keep test-file diffs expanded by default and collapse all projects in the sidebar.
+
+**December 10, 2026 — Codex Cloud environment search and file sharing on iOS.** ChatGPT for iOS 1.2026.336 added search for Cloud computers and saved environments. Users could share files from the file viewer or use Read Aloud on completed replies from Cloud tasks and paired computers signed in with ChatGPT.
+
+**December 10, 2026 — Codex CLI 0.176.0.** The CLI began routing approval requests to users by default. Teams could still choose automatic review with `approvals_reviewer`. The Agents overview gained archived chat search and restore, and `codex exec --json` began reporting message phases and subagent creation events.
+
+**December 11, 2026 — Codex CLI 0.177.0.** Users could find installed ChatGPT plugins with `/plugins` and mention them with autocomplete in Cloud sessions. The terminal kept live output and composer state when users switched conversations, side chats, or Command Center tasks. Vim mode added numeric counts for commands such as `3w` and `2dd`.
+
+**December 11, 2026 — GPT-6.3 Astra begins rolling out in Codex.** OpenAI began rolling out GPT-6.3 Astra in Codex and ChatGPT for Plus, Pro, Business, Edu, and Enterprise users. Users could ask about attached audio or video as the capability rolled out. Persistent mode, available in Codex settings, gives the model more time to work through a single task. The model also launched in the OpenAI API as `gpt-6.3-astra`.
+
+**December 11, 2026 — Codex CLI 0.177.3.** GPT-6.3 Astra became the default model in the bundled CLI catalog. The release also made it available through Amazon Bedrock and Google Cloud Vertex AI. Persistent reasoning is unavailable through those providers, and Fast mode is unavailable through Vertex AI.
+
 ## Codex product surfaces
 
 | Surface | Role |
@@ -276,6 +329,15 @@ The timeline gives priority to OpenAI announcements, OpenAI developer documentat
 - [Codex CLI 0.169.0](https://github.com/openai/codex/releases/tag/rust-v0.169.0)
 - [Codex CLI 0.170.0](https://github.com/openai/codex/releases/tag/rust-v0.170.0)
 - [Codex CLI 0.171.0](https://github.com/openai/codex/releases/tag/rust-v0.171.0)
+- [Introducing GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+- [Codex Cloud updates](https://www.youtube.com/watch?v=LmvFi7__9fc)
+- [Codex CLI 0.172.0](https://github.com/openai/codex/releases/tag/rust-v0.172.0)
+- [Codex CLI 0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0)
+- [Codex CLI 0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0)
+- [Codex CLI 0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0)
+- [Codex CLI 0.176.0](https://github.com/openai/codex/releases/tag/rust-v0.176.0)
+- [Codex CLI 0.177.0](https://github.com/openai/codex/releases/tag/rust-v0.177.0)
+- [Codex CLI 0.177.3](https://github.com/openai/codex/releases/tag/rust-v0.177.3)
 
 ## Contributing updates
 
